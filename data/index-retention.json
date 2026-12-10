@@ -1,0 +1,91 @@
+{
+  "measuredAt": "2026-12-10T18:09:39.681Z",
+  "note": "Pools listed by the CoinGecko onchain megafilter per 1-hour launch window, by age of the window.",
+  "rows": [
+    {
+      "ageHours": 24,
+      "pages": 129,
+      "pools": 2569
+    },
+    {
+      "ageHours": 48,
+      "pages": 126,
+      "pools": 2516
+    },
+    {
+      "ageHours": 72,
+      "pages": 162,
+      "pools": 3240
+    },
+    {
+      "ageHours": 96,
+      "pages": 109,
+      "pools": 2170
+    },
+    {
+      "ageHours": 120,
+      "pages": 100,
+      "pools": 1993
+    },
+    {
+      "ageHours": 144,
+      "pages": 136,
+      "pools": 2713
+    },
+    {
+      "ageHours": 168,
+      "pages": 118,
+      "pools": 2347
+    },
+    {
+      "ageHours": 192,
+      "pages": 15,
+      "pools": 282
+    },
+    {
+      "ageHours": 216,
+      "pages": 7,
+      "pools": 135
+    },
+    {
+      "ageHours": 240,
+      "pages": 5,
+      "pools": 84
+    },
+    {
+      "ageHours": 288,
+      "pages": 3,
+      "pools": 51
+    },
+    {
+      "ageHours": 336,
+      "pages": 3,
+      "pools": 57
+    },
+    {
+      "ageHours": 408,
+      "pages": 3,
+      "pools": 44
+    },
+    {
+      "ageHours": 480,
+      "pages": 2,
+      "pools": 40
+    },
+    {
+      "ageHours": 552,
+      "pages": 2,
+      "pools": 38
+    },
+    {
+      "ageHours": 624,
+      "pages": 2,
+      "pools": 27
+    },
+    {
+      "ageHours": 720,
+      "pages": 2,
+      "pools": 28
+    }
+  ]
+}

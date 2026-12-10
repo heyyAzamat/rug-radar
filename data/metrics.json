@@ -1,0 +1,68 @@
+{
+  "builtAt": "2026-12-10T18:31:19.326Z",
+  "method": {
+    "minVolumeUsd": 100,
+    "windowHours": 24,
+    "minCloseVsPeak": 0.1,
+    "horizonsHours": [
+      1,
+      2,
+      3,
+      6,
+      12,
+      24,
+      48,
+      72,
+      96,
+      120,
+      144,
+      168
+    ],
+    "modelHorizonsHours": [
+      24,
+      72,
+      168
+    ],
+    "featureWindowMinutes": 60,
+    "trainShare": 0.7,
+    "minSample": 30
+  },
+  "features": [
+    "log_volume",
+    "active_slots",
+    "late_volume_share",
+    "log_return",
+    "log_max_gain",
+    "close_vs_high",
+    "last_trade_min",
+    "biggest_slot_share",
+    "dex_pumpfun",
+    "dex_pumpswap",
+    "dex_raydium",
+    "dex_meteora",
+    "dex_other",
+    "quote_sol",
+    "hour_sin",
+    "hour_cos",
+    "weekend"
+  ],
+  "results": [
+    {
+      "horizonHours": 24,
+      "status": "not enough data after time split + embargo",
+      "labelled": 2365,
+      "train": 0,
+      "test": 710
+    },
+    {
+      "horizonHours": 72,
+      "status": "not enough labelled pools yet",
+      "labelled": 0
+    },
+    {
+      "horizonHours": 168,
+      "status": "not enough labelled pools yet",
+      "labelled": 0
+    }
+  ]
+}

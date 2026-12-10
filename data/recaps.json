@@ -1,0 +1,254 @@
+{
+  "recaps": [
+    {
+      "generatedAt": "2026-12-10T18:22:14.561Z",
+      "date": "2026-12-10",
+      "window": {
+        "from": "2026-12-07T18:22:14.561Z",
+        "to": "2026-12-08T18:22:14.561Z"
+      },
+      "launches": 48270,
+      "stillTrading": 537,
+      "stillTradingShare": 0.011124922311995028,
+      "dexMix": [
+        {
+          "family": "pump.fun (bonding curve)",
+          "share": 0.825
+        },
+        {
+          "family": "Meteora",
+          "share": 0.075
+        },
+        {
+          "family": "PumpSwap",
+          "share": 0.06666666666666667
+        },
+        {
+          "family": "LaunchLab / letsbonk",
+          "share": 0.025
+        },
+        {
+          "family": "Other",
+          "share": 0.008333333333333333
+        }
+      ],
+      "breakouts": [
+        {
+          "symbol": "MONERO",
+          "name": "XMR",
+          "mint": "5rMsN4ndKBjfpid5cd3K5UMZWPNFq8wYras5bKua51Yk",
+          "pool": "E7g5wowF7tcqNgsdtBkrYxaR4vCKL1WpqUYtkskPRGya",
+          "dex": "Raydium",
+          "volume24hUsd": 2915554.4397665,
+          "priceChange24hPct": -3.32,
+          "fdvUsd": 1741913562.75685,
+          "createdAt": "2026-12-08T07:21:22Z"
+        },
+        {
+          "symbol": "HYPE",
+          "name": "Hyperliquid",
+          "mint": "5tgEgAD3PDvBAd7EXtg2sPbGiwRdwhL3J7TnZDnCeTsC",
+          "pool": "HMJMEdQZnXmxYmSkV63vSbksyvgS7fgpQwk9ZHMnLRVg",
+          "dex": "Raydium",
+          "volume24hUsd": 2159537.34147731,
+          "priceChange24hPct": -0.21,
+          "fdvUsd": 1224369302.8098,
+          "createdAt": "2026-12-08T16:44:04Z"
+        },
+        {
+          "symbol": "UOX",
+          "name": "UOX",
+          "mint": "5ue6mQjUhET6awVd2fHqEk7GdiV3P3w7Vkxu9TVMrUox",
+          "pool": "EoUAvrJn2x4tdkSoYBb1Vgh6jaFYxmUF1mGtSieB4pEZ",
+          "dex": "Raydium",
+          "volume24hUsd": 938370.293275301,
+          "priceChange24hPct": 0.05,
+          "fdvUsd": 38497398.48,
+          "createdAt": "2026-12-08T10:28:01Z"
+        },
+        {
+          "symbol": "HBAR",
+          "name": "Hedera",
+          "mint": "CQRKkHmEJnYdjNVDmt3uBRHNaL5w6qruB6Suyh86iShG",
+          "pool": "7eUv9FDxozTJehKnfdvKkCDxiPzT11m4Z2bVSdWdtA9R",
+          "dex": "Raydium",
+          "volume24hUsd": 608927.579814144,
+          "priceChange24hPct": -0.31,
+          "fdvUsd": 485870565.051413,
+          "createdAt": "2026-12-08T17:00:30Z"
+        },
+        {
+          "symbol": "ZETA",
+          "name": "ZetaChain",
+          "mint": "4gKKy8iL3RB5qcYcUyh9QRPxVMj41Tc4VG2687gdEChg",
+          "pool": "9qMFfYjvGnVhyhzLQ6Cy77h28yVtGWSRYRRCvHZEKYr8",
+          "dex": "Raydium",
+          "volume24hUsd": 608837.433621672,
+          "priceChange24hPct": -0.12,
+          "fdvUsd": 74827351.7951726,
+          "createdAt": "2026-12-08T16:47:16Z"
+        }
+      ],
+      "rugs": [
+        {
+          "symbol": "UBF",
+          "name": "UBF",
+          "mint": "GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump",
+          "pool": "6AwiVfbCrPLjSwGeFm4ACRbbHAf1nbXNVTssbk6yChFk",
+          "dex": "PumpSwap",
+          "volume24hUsd": 1617887.89528225,
+          "priceChange24hPct": -100,
+          "fdvUsd": 1691.4666257294,
+          "createdAt": "2026-12-08T01:08:29Z"
+        },
+        {
+          "symbol": "ABR",
+          "name": "ABR",
+          "mint": "CB7E2inMSxA83QegqpE8vHcLdCzDG27gzjsZDViNpump",
+          "pool": "2su3hchQzE8isFun76BbtzZAcNszkorcsed8PT3vAHfH",
+          "dex": "PumpSwap",
+          "volume24hUsd": 487335.213802778,
+          "priceChange24hPct": -100,
+          "fdvUsd": 1373.4893654313,
+          "createdAt": "2026-12-08T12:39:10Z"
+        },
+        {
+          "symbol": "L2P",
+          "name": "Layer 2 Protocol",
+          "mint": "SZicbBbwbAA7B1JThd2cS9K9Rg82U6GVKo123Nypump",
+          "pool": "2AvEJe445cFZ3gHJr9zH9MqxfemzVv2CHxcZhSJhhHC3",
+          "dex": "PumpSwap",
+          "volume24hUsd": 236044.34326548,
+          "priceChange24hPct": -100,
+          "fdvUsd": 1268.9089770786,
+          "createdAt": "2026-12-08T03:55:34Z"
+        }
+      ],
+      "freshest": [
+        {
+          "symbol": "GTA 7 VII",
+          "name": "GTA 7 VII",
+          "mint": "Aqdp7kBfi9aUmB5Eiu5ZFtM7TVFMnaUjuYTet1hhKAtj",
+          "pool": "BWMoGuPgHTjqojkyHrJoiY2yH7sVGm2H6JisUHvxGxuf",
+          "dex": "PumpSwap",
+          "volume24hUsd": 50942711.8624039,
+          "priceChange24hPct": 13762.14,
+          "fdvUsd": 5949519.47124552,
+          "createdAt": "2026-12-10T01:42:58Z"
+        },
+        {
+          "symbol": "STRN",
+          "name": "Saturn",
+          "mint": "BbDNAy6X1B9XpSaSt6NG5HiUvbaKjkWEZLPRn5ZdcgXG",
+          "pool": "2rL51cFwMgqjdxGnkRkkznu3W6McDu1Vmr6dDhCGqmZ9",
+          "dex": "PumpSwap",
+          "volume24hUsd": 47564505.2757417,
+          "priceChange24hPct": 1535010.96,
+          "fdvUsd": 206334952.464715,
+          "createdAt": "2026-12-09T18:57:29Z"
+        },
+        {
+          "symbol": "UKFLMS",
+          "name": "UK FINANCIAL MOONSHOT TOKEN",
+          "mint": "A5RibsKRabNKXRNDi7GULusJ8TSDLRT3AjfZo2EhTwhZ",
+          "pool": "56qoem23TVXKNZx4v6xXFWMi9JUu2spEzCi3zzwEed6t",
+          "dex": "PumpSwap",
+          "volume24hUsd": 27333528.5792209,
+          "priceChange24hPct": 165.08,
+          "fdvUsd": 148386.368835929,
+          "createdAt": "2026-12-10T02:20:06Z"
+        },
+        {
+          "symbol": "AU79",
+          "name": "UNITED GOLD RESERVE",
+          "mint": "BerjJpQqYPxBeLi5y6i8izHkMqA4Ah3DysuMByLRSUx6",
+          "pool": "EsBdrzYFd1XGk2kgvYog93rGw9t38Y5umPmZR29eV73N",
+          "dex": "PumpSwap",
+          "volume24hUsd": 18977071.3798842,
+          "priceChange24hPct": 105.58,
+          "fdvUsd": 116652.1572,
+          "createdAt": "2026-12-10T14:16:10Z"
+        },
+        {
+          "symbol": "GUNGUN",
+          "name": "GUNGUN",
+          "mint": "AHZN8nyPbnDwL7xZ71eVmzHrQFgCbYyCvGEQJqn5DiqN",
+          "pool": "Fsz9NDKPg9uKsqGkkXQW7VmjHbHhAJ7ZeXcjBAm6mJ2M",
+          "dex": "PumpSwap",
+          "volume24hUsd": 18563343.0735729,
+          "priceChange24hPct": 13791.78,
+          "fdvUsd": 8473404.994,
+          "createdAt": "2026-12-10T12:36:26Z"
+        }
+      ],
+      "trending": [
+        {
+          "symbol": "TWO",
+          "name": "TwoStrangers",
+          "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+          "pool": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+          "dex": "PumpSwap",
+          "volume24hUsd": 4164511.65205205,
+          "priceChange24hPct": 329.223,
+          "fdvUsd": 1396923.85309919,
+          "createdAt": "2026-12-09T12:10:13Z"
+        },
+        {
+          "symbol": "QEPE",
+          "name": "Quantum Pepe",
+          "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+          "pool": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+          "dex": "PumpSwap",
+          "volume24hUsd": 6103948.63407696,
+          "priceChange24hPct": 859.548,
+          "fdvUsd": 365387.470182803,
+          "createdAt": "2026-12-09T23:20:45Z"
+        },
+        {
+          "symbol": "CLAUDIA",
+          "name": "Claudia",
+          "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+          "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+          "dex": "PumpSwap",
+          "volume24hUsd": 1163161.39930882,
+          "priceChange24hPct": -15.171,
+          "fdvUsd": 11560386.9389028,
+          "createdAt": "2026-10-07T01:44:30Z"
+        },
+        {
+          "symbol": "TripleT",
+          "name": "Tung Tung Tung Sahur",
+          "mint": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+          "pool": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+          "dex": "PumpSwap",
+          "volume24hUsd": 774303.60131357,
+          "priceChange24hPct": 17.761,
+          "fdvUsd": 2284586.68877926,
+          "createdAt": "2026-02-24T08:43:46Z"
+        },
+        {
+          "symbol": "SI",
+          "name": "Super Inu",
+          "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+          "pool": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+          "dex": "Raydium",
+          "volume24hUsd": 278001.564012596,
+          "priceChange24hPct": -10.412,
+          "fdvUsd": 14527821.6368454,
+          "createdAt": "2026-09-21T15:45:01Z"
+        }
+      ],
+      "solPriceUsd": 59.38,
+      "headline": "48,270 Solana tokens launched in one day. Two days later, 98.9% have stopped trading.",
+      "paragraphs": [
+        "Between Dec 7, 18:22 UTC and Dec 8, 18:22 UTC, 48,270 new Solana pools were created — about 2,011 an hour. pump.fun (bonding curve) carried 83% of them.",
+        "Two days on, only 537 of them (1.1%) still traded at least $100 in the last 24 hours. The rest went quiet.",
+        "The breakout: $MONERO, with $2.9M traded in the last 24 h (−3% on the day), ahead of $HYPE ($2.2M).",
+        "Biggest crash: $UBF drew $1.6M of trading and then fell 100% in a day — one of 3 high-volume launches that lost 90%+.",
+        "Today's biggest newcomer so far: $GTA 7 VII with $50.9M in volume.",
+        "Volume on brand-new tokens often includes bot and wash trading, so treat big numbers with care.",
+        "SOL trades at $59.38."
+      ]
+    }
+  ]
+}
