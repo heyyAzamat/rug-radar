@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-10T18:31:19.296Z",
+  "builtAt": "2026-12-10T18:41:44.568Z",
   "method": {
     "minVolumeUsd": 100,
     "windowHours": 24,
@@ -19,234 +19,402 @@
       168
     ],
     "modelHorizonsHours": [
+      6,
       24,
       72,
       168
     ],
+    "minTestSurvivors": 30,
     "featureWindowMinutes": 60,
     "trainShare": 0.7,
     "minSample": 30
   },
   "cohort": {
-    "pools": 4325,
-    "launchedFrom": "2026-12-07T12:35:39.000Z",
+    "pools": 6415,
+    "launchedFrom": "2026-12-06T09:31:36.000Z",
     "launchedTo": "2026-12-09T17:45:14.000Z",
-    "observedUntil": "2026-12-10T18:31:14.000Z",
+    "observedUntil": "2026-12-10T18:41:40.000Z",
     "families": {
-      "pump.fun (bonding curve)": 3544,
-      "Meteora": 397,
-      "Orca": 15,
-      "Other": 34,
-      "PumpSwap": 284,
-      "LaunchLab / letsbonk": 35,
-      "Raydium": 16
+      "pump.fun (bonding curve)": 5215,
+      "Meteora": 607,
+      "Orca": 19,
+      "Other": 57,
+      "PumpSwap": 431,
+      "LaunchLab / letsbonk": 56,
+      "Raydium": 30
     },
-    "noTradesAfterFirstHour": 3449,
-    "medianFirstHourVolumeUsd": 391.33
+    "noTradesAfterFirstHour": 4983,
+    "medianFirstHourVolumeUsd": 401.77
   },
   "survival": [
     {
       "horizonHours": 1,
       "All": {
-        "n": 4245,
-        "alive": 170,
+        "n": 6335,
+        "alive": 270,
         "censored": 80,
-        "share": 0.04,
+        "share": 0.0426,
         "ci": [
-          0.0346,
-          0.0464
+          0.0379,
+          0.0479
         ]
       },
       "pump.fun (bonding curve)": {
-        "n": 3479,
-        "alive": 137,
+        "n": 5150,
+        "alive": 210,
         "censored": 65,
-        "share": 0.0394,
+        "share": 0.0408,
         "ci": [
-          0.0334,
-          0.0464
+          0.0357,
+          0.0465
         ]
       },
       "Meteora": {
-        "n": 385,
-        "alive": 8,
+        "n": 595,
+        "alive": 15,
         "censored": 12,
-        "share": 0.0208,
+        "share": 0.0252,
         "ci": [
-          0.0106,
-          0.0405
+          0.0153,
+          0.0412
         ]
       },
       "Orca": {
-        "n": 15,
+        "n": 19,
         "alive": 0,
         "censored": 0,
         "share": 0,
         "ci": [
           0,
-          0.2039
+          0.1682
         ]
       },
       "Other": {
-        "n": 34,
-        "alive": 2,
+        "n": 57,
+        "alive": 4,
         "censored": 0,
-        "share": 0.0588,
+        "share": 0.0702,
         "ci": [
-          0.0163,
-          0.1909
+          0.0276,
+          0.167
         ]
       },
       "PumpSwap": {
-        "n": 281,
-        "alive": 17,
+        "n": 428,
+        "alive": 28,
         "censored": 3,
-        "share": 0.0605,
+        "share": 0.0654,
         "ci": [
-          0.0381,
-          0.0947
+          0.0456,
+          0.0929
         ]
       },
       "LaunchLab / letsbonk": {
-        "n": 35,
-        "alive": 2,
+        "n": 56,
+        "alive": 3,
         "censored": 0,
-        "share": 0.0571,
+        "share": 0.0536,
         "ci": [
-          0.0158,
-          0.1861
+          0.0184,
+          0.1461
         ]
       },
       "Raydium": {
-        "n": 16,
-        "alive": 4,
+        "n": 30,
+        "alive": 10,
         "censored": 0,
-        "share": 0.25,
+        "share": 0.3333,
         "ci": [
-          0.1018,
-          0.495
+          0.1923,
+          0.5122
         ]
       }
     },
     {
       "horizonHours": 2,
       "All": {
-        "n": 4165,
-        "alive": 147,
+        "n": 6255,
+        "alive": 228,
         "censored": 160,
-        "share": 0.0353,
+        "share": 0.0365,
         "ci": [
-          0.0301,
-          0.0413
+          0.0321,
+          0.0414
         ]
       },
       "pump.fun (bonding curve)": {
-        "n": 3408,
-        "alive": 121,
+        "n": 5079,
+        "alive": 182,
         "censored": 136,
-        "share": 0.0355,
+        "share": 0.0358,
         "ci": [
-          0.0298,
-          0.0423
+          0.0311,
+          0.0413
         ]
       },
       "Meteora": {
-        "n": 382,
-        "alive": 4,
+        "n": 592,
+        "alive": 8,
         "censored": 15,
-        "share": 0.0105,
+        "share": 0.0135,
         "ci": [
-          0.0041,
-          0.0266
+          0.0069,
+          0.0264
         ]
       },
       "Orca": {
-        "n": 15,
+        "n": 19,
         "alive": 0,
         "censored": 0,
         "share": 0,
         "ci": [
           0,
-          0.2039
+          0.1682
         ]
       },
       "Other": {
-        "n": 32,
-        "alive": 2,
+        "n": 55,
+        "alive": 4,
         "censored": 2,
-        "share": 0.0625,
+        "share": 0.0727,
         "ci": [
-          0.0173,
-          0.2015
+          0.0286,
+          0.1726
         ]
       },
       "PumpSwap": {
-        "n": 279,
-        "alive": 15,
+        "n": 426,
+        "alive": 22,
         "censored": 5,
-        "share": 0.0538,
+        "share": 0.0516,
         "ci": [
-          0.0328,
-          0.0868
+          0.0343,
+          0.077
         ]
       },
       "LaunchLab / letsbonk": {
-        "n": 33,
-        "alive": 1,
+        "n": 54,
+        "alive": 2,
         "censored": 2,
-        "share": 0.0303,
+        "share": 0.037,
         "ci": [
-          0.0054,
-          0.1532
+          0.0102,
+          0.1254
         ]
       },
       "Raydium": {
-        "n": 16,
-        "alive": 4,
+        "n": 30,
+        "alive": 10,
         "censored": 0,
-        "share": 0.25,
+        "share": 0.3333,
         "ci": [
-          0.1018,
-          0.495
+          0.1923,
+          0.5122
         ]
       }
     },
     {
       "horizonHours": 3,
       "All": {
-        "n": 4085,
-        "alive": 129,
+        "n": 6175,
+        "alive": 201,
         "censored": 240,
-        "share": 0.0316,
+        "share": 0.0326,
         "ci": [
-          0.0266,
-          0.0374
+          0.0284,
+          0.0373
         ]
       },
       "pump.fun (bonding curve)": {
-        "n": 3343,
-        "alive": 105,
+        "n": 5014,
+        "alive": 161,
         "censored": 201,
-        "share": 0.0314,
+        "share": 0.0321,
         "ci": [
-          0.026,
-          0.0379
+          0.0276,
+          0.0374
         ]
       },
       "Meteora": {
-        "n": 377,
-        "alive": 4,
+        "n": 587,
+        "alive": 6,
         "censored": 20,
-        "share": 0.0106,
+        "share": 0.0102,
         "ci": [
-          0.0041,
-          0.027
+          0.0047,
+          0.0221
+        ]
+      },
+      "Orca": {
+        "n": 17,
+        "alive": 0,
+        "censored": 2,
+        "share": 0,
+        "ci": [
+          0,
+          0.1843
+        ]
+      },
+      "Other": {
+        "n": 55,
+        "alive": 4,
+        "censored": 2,
+        "share": 0.0727,
+        "ci": [
+          0.0286,
+          0.1726
+        ]
+      },
+      "PumpSwap": {
+        "n": 420,
+        "alive": 18,
+        "censored": 11,
+        "share": 0.0429,
+        "ci": [
+          0.0273,
+          0.0667
+        ]
+      },
+      "LaunchLab / letsbonk": {
+        "n": 52,
+        "alive": 2,
+        "censored": 4,
+        "share": 0.0385,
+        "ci": [
+          0.0106,
+          0.1298
+        ]
+      },
+      "Raydium": {
+        "n": 30,
+        "alive": 10,
+        "censored": 0,
+        "share": 0.3333,
+        "ci": [
+          0.1923,
+          0.5122
+        ]
+      }
+    },
+    {
+      "horizonHours": 6,
+      "All": {
+        "n": 5935,
+        "alive": 152,
+        "censored": 480,
+        "share": 0.0256,
+        "ci": [
+          0.0219,
+          0.0299
+        ]
+      },
+      "pump.fun (bonding curve)": {
+        "n": 4818,
+        "alive": 118,
+        "censored": 397,
+        "share": 0.0245,
+        "ci": [
+          0.0205,
+          0.0292
+        ]
+      },
+      "Meteora": {
+        "n": 566,
+        "alive": 5,
+        "censored": 41,
+        "share": 0.0088,
+        "ci": [
+          0.0038,
+          0.0205
+        ]
+      },
+      "Orca": {
+        "n": 16,
+        "alive": 0,
+        "censored": 3,
+        "share": 0,
+        "ci": [
+          0,
+          0.1936
+        ]
+      },
+      "Other": {
+        "n": 54,
+        "alive": 4,
+        "censored": 3,
+        "share": 0.0741,
+        "ci": [
+          0.0292,
+          0.1755
+        ]
+      },
+      "PumpSwap": {
+        "n": 401,
+        "alive": 14,
+        "censored": 30,
+        "share": 0.0349,
+        "ci": [
+          0.0209,
+          0.0577
+        ]
+      },
+      "LaunchLab / letsbonk": {
+        "n": 51,
+        "alive": 2,
+        "censored": 5,
+        "share": 0.0392,
+        "ci": [
+          0.0108,
+          0.1322
+        ]
+      },
+      "Raydium": {
+        "n": 29,
+        "alive": 9,
+        "censored": 1,
+        "share": 0.3103,
+        "ci": [
+          0.1728,
+          0.4923
+        ]
+      }
+    },
+    {
+      "horizonHours": 12,
+      "All": {
+        "n": 5415,
+        "alive": 116,
+        "censored": 1000,
+        "share": 0.0214,
+        "ci": [
+          0.0179,
+          0.0256
+        ]
+      },
+      "pump.fun (bonding curve)": {
+        "n": 4394,
+        "alive": 91,
+        "censored": 821,
+        "share": 0.0207,
+        "ci": [
+          0.0169,
+          0.0254
+        ]
+      },
+      "Meteora": {
+        "n": 515,
+        "alive": 3,
+        "censored": 92,
+        "share": 0.0058,
+        "ci": [
+          0.002,
+          0.017
         ]
       },
       "Orca": {
         "n": 13,
         "alive": 0,
-        "censored": 2,
+        "censored": 6,
         "share": 0,
         "ci": [
           0,
@@ -254,165 +422,82 @@
         ]
       },
       "Other": {
-        "n": 32,
-        "alive": 2,
-        "censored": 2,
-        "share": 0.0625,
+        "n": 49,
+        "alive": 4,
+        "censored": 8,
+        "share": 0.0816,
         "ci": [
-          0.0173,
-          0.2015
+          0.0322,
+          0.1919
         ]
       },
       "PumpSwap": {
-        "n": 273,
-        "alive": 13,
-        "censored": 11,
-        "share": 0.0476,
+        "n": 369,
+        "alive": 11,
+        "censored": 62,
+        "share": 0.0298,
         "ci": [
-          0.028,
-          0.0798
+          0.0167,
+          0.0526
         ]
       },
       "LaunchLab / letsbonk": {
-        "n": 31,
+        "n": 49,
         "alive": 1,
-        "censored": 4,
-        "share": 0.0323,
+        "censored": 7,
+        "share": 0.0204,
         "ci": [
-          0.0057,
-          0.1619
+          0.0036,
+          0.1069
         ]
       },
       "Raydium": {
-        "n": 16,
-        "alive": 4,
-        "censored": 0,
-        "share": 0.25,
+        "n": 26,
+        "alive": 6,
+        "censored": 4,
+        "share": 0.2308,
         "ci": [
-          0.1018,
-          0.495
+          0.1103,
+          0.4205
         ]
       }
     },
     {
-      "horizonHours": 6,
+      "horizonHours": 24,
       "All": {
-        "n": 3845,
-        "alive": 92,
-        "censored": 480,
-        "share": 0.0239,
+        "n": 4455,
+        "alive": 52,
+        "censored": 1960,
+        "share": 0.0117,
         "ci": [
-          0.0196,
-          0.0293
+          0.0089,
+          0.0153
         ]
       },
       "pump.fun (bonding curve)": {
-        "n": 3147,
-        "alive": 73,
-        "censored": 397,
-        "share": 0.0232,
+        "n": 3595,
+        "alive": 38,
+        "censored": 1620,
+        "share": 0.0106,
         "ci": [
-          0.0185,
-          0.0291
+          0.0077,
+          0.0145
         ]
       },
       "Meteora": {
-        "n": 356,
-        "alive": 3,
-        "censored": 41,
-        "share": 0.0084,
-        "ci": [
-          0.0029,
-          0.0245
-        ]
-      },
-      "Orca": {
-        "n": 12,
+        "n": 444,
         "alive": 0,
-        "censored": 3,
+        "censored": 163,
         "share": 0,
         "ci": [
           0,
-          0.2425
-        ]
-      },
-      "Other": {
-        "n": 31,
-        "alive": 2,
-        "censored": 3,
-        "share": 0.0645,
-        "ci": [
-          0.0179,
-          0.2072
-        ]
-      },
-      "PumpSwap": {
-        "n": 254,
-        "alive": 9,
-        "censored": 30,
-        "share": 0.0354,
-        "ci": [
-          0.0188,
-          0.066
-        ]
-      },
-      "LaunchLab / letsbonk": {
-        "n": 30,
-        "alive": 1,
-        "censored": 5,
-        "share": 0.0333,
-        "ci": [
-          0.0059,
-          0.1667
-        ]
-      },
-      "Raydium": {
-        "n": 15,
-        "alive": 4,
-        "censored": 1,
-        "share": 0.2667,
-        "ci": [
-          0.109,
-          0.5195
-        ]
-      }
-    },
-    {
-      "horizonHours": 12,
-      "All": {
-        "n": 3325,
-        "alive": 68,
-        "censored": 1000,
-        "share": 0.0205,
-        "ci": [
-          0.0162,
-          0.0258
-        ]
-      },
-      "pump.fun (bonding curve)": {
-        "n": 2723,
-        "alive": 54,
-        "censored": 821,
-        "share": 0.0198,
-        "ci": [
-          0.0152,
-          0.0258
-        ]
-      },
-      "Meteora": {
-        "n": 305,
-        "alive": 2,
-        "censored": 92,
-        "share": 0.0066,
-        "ci": [
-          0.0018,
-          0.0236
+          0.0086
         ]
       },
       "Orca": {
         "n": 9,
         "alive": 0,
-        "censored": 6,
+        "censored": 10,
         "share": 0,
         "ci": [
           0,
@@ -420,248 +505,165 @@
         ]
       },
       "Other": {
-        "n": 26,
-        "alive": 2,
-        "censored": 8,
-        "share": 0.0769,
-        "ci": [
-          0.0214,
-          0.2414
-        ]
-      },
-      "PumpSwap": {
-        "n": 222,
-        "alive": 7,
-        "censored": 62,
-        "share": 0.0315,
-        "ci": [
-          0.0154,
-          0.0636
-        ]
-      },
-      "LaunchLab / letsbonk": {
-        "n": 28,
-        "alive": 0,
-        "censored": 7,
-        "share": 0,
-        "ci": [
-          0,
-          0.1206
-        ]
-      },
-      "Raydium": {
-        "n": 12,
+        "n": 38,
         "alive": 3,
-        "censored": 4,
-        "share": 0.25,
-        "ci": [
-          0.0889,
-          0.5323
-        ]
-      }
-    },
-    {
-      "horizonHours": 24,
-      "All": {
-        "n": 2365,
-        "alive": 24,
-        "censored": 1960,
-        "share": 0.0101,
-        "ci": [
-          0.0068,
-          0.0151
-        ]
-      },
-      "pump.fun (bonding curve)": {
-        "n": 1924,
-        "alive": 17,
-        "censored": 1620,
-        "share": 0.0088,
-        "ci": [
-          0.0055,
-          0.0141
-        ]
-      },
-      "Meteora": {
-        "n": 234,
-        "alive": 0,
-        "censored": 163,
-        "share": 0,
-        "ci": [
-          0,
-          0.0162
-        ]
-      },
-      "Orca": {
-        "n": 5,
-        "alive": 0,
-        "censored": 10,
-        "share": 0,
-        "ci": [
-          0,
-          0.4345
-        ]
-      },
-      "Other": {
-        "n": 15,
-        "alive": 2,
         "censored": 19,
-        "share": 0.1333,
+        "share": 0.0789,
         "ci": [
-          0.0374,
-          0.3788
+          0.0272,
+          0.208
         ]
       },
       "PumpSwap": {
-        "n": 159,
-        "alive": 4,
+        "n": 306,
+        "alive": 7,
         "censored": 125,
-        "share": 0.0252,
+        "share": 0.0229,
         "ci": [
-          0.0098,
-          0.0629
+          0.0111,
+          0.0465
         ]
       },
       "LaunchLab / letsbonk": {
-        "n": 19,
-        "alive": 0,
+        "n": 40,
+        "alive": 1,
         "censored": 16,
-        "share": 0,
+        "share": 0.025,
         "ci": [
-          0,
-          0.1682
+          0.0044,
+          0.1288
         ]
       },
       "Raydium": {
-        "n": 9,
-        "alive": 1,
+        "n": 23,
+        "alive": 3,
         "censored": 7,
-        "share": 0.1111,
+        "share": 0.1304,
         "ci": [
-          0.0199,
-          0.435
+          0.0454,
+          0.3213
         ]
       }
     },
     {
       "horizonHours": 48,
       "All": {
-        "n": 503,
-        "alive": 4,
+        "n": 2593,
+        "alive": 21,
         "censored": 3822,
-        "share": 0.008,
+        "share": 0.0081,
         "ci": [
-          0.0031,
-          0.0203
+          0.0053,
+          0.0123
         ]
       },
       "pump.fun (bonding curve)": {
-        "n": 419,
-        "alive": 3,
+        "n": 2090,
+        "alive": 13,
         "censored": 3125,
-        "share": 0.0072,
+        "share": 0.0062,
         "ci": [
-          0.0024,
-          0.0208
+          0.0036,
+          0.0106
         ]
       },
       "Meteora": {
-        "n": 37,
-        "alive": 0,
+        "n": 247,
+        "alive": 1,
         "censored": 360,
-        "share": 0,
+        "share": 0.004,
         "ci": [
-          0,
-          0.0941
+          0.0007,
+          0.0226
         ]
       },
       "Orca": {
-        "n": 3,
-        "alive": 0,
+        "n": 7,
+        "alive": 1,
         "censored": 12,
-        "share": 0,
+        "share": 0.1429,
         "ci": [
-          0,
-          0.5615
+          0.0257,
+          0.5131
         ]
       },
       "Other": {
-        "n": 6,
+        "n": 29,
         "alive": 0,
         "censored": 28,
         "share": 0,
         "ci": [
           0,
-          0.3903
+          0.117
         ]
       },
       "PumpSwap": {
-        "n": 34,
-        "alive": 1,
+        "n": 181,
+        "alive": 4,
         "censored": 250,
-        "share": 0.0294,
+        "share": 0.0221,
         "ci": [
-          0.0052,
-          0.1492
+          0.0086,
+          0.0554
         ]
       },
       "LaunchLab / letsbonk": {
-        "n": 3,
-        "alive": 0,
+        "n": 24,
+        "alive": 1,
         "censored": 32,
-        "share": 0,
+        "share": 0.0417,
         "ci": [
-          0,
-          0.5615
+          0.0074,
+          0.2024
         ]
       },
       "Raydium": {
-        "n": 1,
-        "alive": 0,
+        "n": 15,
+        "alive": 1,
         "censored": 15,
-        "share": 0,
+        "share": 0.0667,
         "ci": [
-          0,
-          0.7935
+          0.0119,
+          0.2982
         ]
       }
     },
     {
       "horizonHours": 72,
       "All": {
-        "n": 0,
-        "alive": 0,
-        "censored": 4325,
-        "share": null,
+        "n": 691,
+        "alive": 6,
+        "censored": 5724,
+        "share": 0.0087,
         "ci": [
-          0,
-          0
+          0.004,
+          0.0188
         ]
       },
       "pump.fun (bonding curve)": {
-        "n": 0,
-        "alive": 0,
-        "censored": 3544,
-        "share": null,
+        "n": 544,
+        "alive": 4,
+        "censored": 4671,
+        "share": 0.0074,
         "ci": [
-          0,
-          0
+          0.0029,
+          0.0188
         ]
       },
       "Meteora": {
-        "n": 0,
+        "n": 79,
         "alive": 0,
-        "censored": 397,
-        "share": null,
+        "censored": 528,
+        "share": 0,
         "ci": [
           0,
-          0
+          0.0464
         ]
       },
       "Orca": {
         "n": 0,
         "alive": 0,
-        "censored": 15,
+        "censored": 19,
         "share": null,
         "ci": [
           0,
@@ -669,43 +671,43 @@
         ]
       },
       "Other": {
-        "n": 0,
-        "alive": 0,
-        "censored": 34,
-        "share": null,
+        "n": 10,
+        "alive": 1,
+        "censored": 47,
+        "share": 0.1,
         "ci": [
-          0,
-          0
+          0.0179,
+          0.4042
         ]
       },
       "PumpSwap": {
-        "n": 0,
+        "n": 43,
         "alive": 0,
-        "censored": 284,
-        "share": null,
+        "censored": 388,
+        "share": 0,
         "ci": [
           0,
-          0
+          0.082
         ]
       },
       "LaunchLab / letsbonk": {
-        "n": 0,
-        "alive": 0,
-        "censored": 35,
-        "share": null,
+        "n": 9,
+        "alive": 1,
+        "censored": 47,
+        "share": 0.1111,
         "ci": [
-          0,
-          0
+          0.0199,
+          0.435
         ]
       },
       "Raydium": {
-        "n": 0,
+        "n": 6,
         "alive": 0,
-        "censored": 16,
-        "share": null,
+        "censored": 24,
+        "share": 0,
         "ci": [
           0,
-          0
+          0.3903
         ]
       }
     },
@@ -714,7 +716,7 @@
       "All": {
         "n": 0,
         "alive": 0,
-        "censored": 4325,
+        "censored": 6415,
         "share": null,
         "ci": [
           0,
@@ -724,7 +726,7 @@
       "pump.fun (bonding curve)": {
         "n": 0,
         "alive": 0,
-        "censored": 3544,
+        "censored": 5215,
         "share": null,
         "ci": [
           0,
@@ -734,7 +736,7 @@
       "Meteora": {
         "n": 0,
         "alive": 0,
-        "censored": 397,
+        "censored": 607,
         "share": null,
         "ci": [
           0,
@@ -744,7 +746,7 @@
       "Orca": {
         "n": 0,
         "alive": 0,
-        "censored": 15,
+        "censored": 19,
         "share": null,
         "ci": [
           0,
@@ -754,7 +756,7 @@
       "Other": {
         "n": 0,
         "alive": 0,
-        "censored": 34,
+        "censored": 57,
         "share": null,
         "ci": [
           0,
@@ -764,7 +766,7 @@
       "PumpSwap": {
         "n": 0,
         "alive": 0,
-        "censored": 284,
+        "censored": 431,
         "share": null,
         "ci": [
           0,
@@ -774,7 +776,7 @@
       "LaunchLab / letsbonk": {
         "n": 0,
         "alive": 0,
-        "censored": 35,
+        "censored": 56,
         "share": null,
         "ci": [
           0,
@@ -784,7 +786,7 @@
       "Raydium": {
         "n": 0,
         "alive": 0,
-        "censored": 16,
+        "censored": 30,
         "share": null,
         "ci": [
           0,
@@ -797,7 +799,7 @@
       "All": {
         "n": 0,
         "alive": 0,
-        "censored": 4325,
+        "censored": 6415,
         "share": null,
         "ci": [
           0,
@@ -807,7 +809,7 @@
       "pump.fun (bonding curve)": {
         "n": 0,
         "alive": 0,
-        "censored": 3544,
+        "censored": 5215,
         "share": null,
         "ci": [
           0,
@@ -817,7 +819,7 @@
       "Meteora": {
         "n": 0,
         "alive": 0,
-        "censored": 397,
+        "censored": 607,
         "share": null,
         "ci": [
           0,
@@ -827,7 +829,7 @@
       "Orca": {
         "n": 0,
         "alive": 0,
-        "censored": 15,
+        "censored": 19,
         "share": null,
         "ci": [
           0,
@@ -837,7 +839,7 @@
       "Other": {
         "n": 0,
         "alive": 0,
-        "censored": 34,
+        "censored": 57,
         "share": null,
         "ci": [
           0,
@@ -847,7 +849,7 @@
       "PumpSwap": {
         "n": 0,
         "alive": 0,
-        "censored": 284,
+        "censored": 431,
         "share": null,
         "ci": [
           0,
@@ -857,7 +859,7 @@
       "LaunchLab / letsbonk": {
         "n": 0,
         "alive": 0,
-        "censored": 35,
+        "censored": 56,
         "share": null,
         "ci": [
           0,
@@ -867,7 +869,7 @@
       "Raydium": {
         "n": 0,
         "alive": 0,
-        "censored": 16,
+        "censored": 30,
         "share": null,
         "ci": [
           0,
@@ -880,7 +882,7 @@
       "All": {
         "n": 0,
         "alive": 0,
-        "censored": 4325,
+        "censored": 6415,
         "share": null,
         "ci": [
           0,
@@ -890,7 +892,7 @@
       "pump.fun (bonding curve)": {
         "n": 0,
         "alive": 0,
-        "censored": 3544,
+        "censored": 5215,
         "share": null,
         "ci": [
           0,
@@ -900,7 +902,7 @@
       "Meteora": {
         "n": 0,
         "alive": 0,
-        "censored": 397,
+        "censored": 607,
         "share": null,
         "ci": [
           0,
@@ -910,7 +912,7 @@
       "Orca": {
         "n": 0,
         "alive": 0,
-        "censored": 15,
+        "censored": 19,
         "share": null,
         "ci": [
           0,
@@ -920,7 +922,7 @@
       "Other": {
         "n": 0,
         "alive": 0,
-        "censored": 34,
+        "censored": 57,
         "share": null,
         "ci": [
           0,
@@ -930,7 +932,7 @@
       "PumpSwap": {
         "n": 0,
         "alive": 0,
-        "censored": 284,
+        "censored": 431,
         "share": null,
         "ci": [
           0,
@@ -940,7 +942,7 @@
       "LaunchLab / letsbonk": {
         "n": 0,
         "alive": 0,
-        "censored": 35,
+        "censored": 56,
         "share": null,
         "ci": [
           0,
@@ -950,7 +952,7 @@
       "Raydium": {
         "n": 0,
         "alive": 0,
-        "censored": 16,
+        "censored": 30,
         "share": null,
         "ci": [
           0,
@@ -963,7 +965,7 @@
       "All": {
         "n": 0,
         "alive": 0,
-        "censored": 4325,
+        "censored": 6415,
         "share": null,
         "ci": [
           0,
@@ -973,7 +975,7 @@
       "pump.fun (bonding curve)": {
         "n": 0,
         "alive": 0,
-        "censored": 3544,
+        "censored": 5215,
         "share": null,
         "ci": [
           0,
@@ -983,7 +985,7 @@
       "Meteora": {
         "n": 0,
         "alive": 0,
-        "censored": 397,
+        "censored": 607,
         "share": null,
         "ci": [
           0,
@@ -993,7 +995,7 @@
       "Orca": {
         "n": 0,
         "alive": 0,
-        "censored": 15,
+        "censored": 19,
         "share": null,
         "ci": [
           0,
@@ -1003,7 +1005,7 @@
       "Other": {
         "n": 0,
         "alive": 0,
-        "censored": 34,
+        "censored": 57,
         "share": null,
         "ci": [
           0,
@@ -1013,7 +1015,7 @@
       "PumpSwap": {
         "n": 0,
         "alive": 0,
-        "censored": 284,
+        "censored": 431,
         "share": null,
         "ci": [
           0,
@@ -1023,7 +1025,7 @@
       "LaunchLab / letsbonk": {
         "n": 0,
         "alive": 0,
-        "censored": 35,
+        "censored": 56,
         "share": null,
         "ci": [
           0,
@@ -1033,7 +1035,7 @@
       "Raydium": {
         "n": 0,
         "alive": 0,
-        "censored": 16,
+        "censored": 30,
         "share": null,
         "ci": [
           0,
