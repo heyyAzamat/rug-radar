@@ -123,3 +123,7 @@ docs/                   demo script, Dialect registry text
 ```
 
 Data provided by [CoinGecko](https://www.coingecko.com/en/api).
+
+## License
+
+MIT — see [LICENSE](LICENSE). Market data remains subject to the [CoinGecko API Terms](https://www.coingecko.com/en/api_terms).
