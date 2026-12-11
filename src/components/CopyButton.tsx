@@ -12,7 +12,7 @@ export function CopyButton({ text }: { text: string }) {
         setDone(true);
         setTimeout(() => setDone(false), 1200);
       }}
-      className="rounded border border-line px-1.5 text-xs hover:border-s1"
+      className="rounded-full border border-line px-2 text-xs hover:border-text"
     >
       {done ? "copied" : "copy"}
     </button>

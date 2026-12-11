@@ -26,8 +26,8 @@ async function WalletView({ params }: { params: PageProps<"/wallet/[address]">["
   return (
     <div className="space-y-6">
       <header>
-        <p className="mb-2 text-sm font-medium uppercase tracking-wider text-s1">Wallet scan</p>
-        <h1 className="text-3xl font-semibold tracking-tight">
+        <p className="eyebrow mb-2">Wallet scan</p>
+        <h1 className="text-3xl tracking-tight">
           {priced.length ? (
             <>
               <span className="text-bad">{fmtInt(dead.length)}</span> of {fmtInt(priced.length)} tokens in this wallet have stopped trading.

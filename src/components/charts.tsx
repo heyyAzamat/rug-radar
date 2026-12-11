@@ -17,12 +17,12 @@ import {
 } from "recharts";
 
 export const SERIES = ["var(--s1)", "var(--s2)", "var(--s3)", "var(--s4)", "var(--s5)"];
-const AXIS = { stroke: "#5a5a5e", fontSize: 12, tickLine: false, axisLine: false } as const;
-const GRID = { stroke: "#2c2c2f", strokeDasharray: "0", vertical: false } as const;
+const AXIS = { stroke: "#6b6b6b", fontSize: 12, tickLine: false, axisLine: false } as const;
+const GRID = { stroke: "#1f1f1f", strokeDasharray: "0", vertical: false } as const;
 const pct = (v: number, d = 0) => `${(v * 100).toFixed(d)}%`;
 
 function Tip({ children }: { children: React.ReactNode }) {
-  return <div className="rounded-lg border border-line bg-surface-2 px-3 py-2 text-xs shadow-xl">{children}</div>;
+  return <div className="rounded-2xl border border-line bg-surface-2 px-3 py-2 text-xs shadow-xl">{children}</div>;
 }
 
 // ---------------- Survival curves ----------------
@@ -205,7 +205,7 @@ export function PriceChart({ data }: { data: { t: string; close: number; volume:
         <BarChart data={data} margin={{ top: 0, right: 8, bottom: 0, left: 0 }} barCategoryGap={1}>
           <XAxis dataKey="t" hide />
           <YAxis width={64} {...AXIS} tick={false} />
-          <Bar dataKey="volume" fill="#5a5a5e" radius={[2, 2, 0, 0]} isAnimationActive={false} />
+          <Bar dataKey="volume" fill="#3a3a3a" radius={[2, 2, 0, 0]} isAnimationActive={false} />
         </BarChart>
       </ResponsiveContainer>
     </div>

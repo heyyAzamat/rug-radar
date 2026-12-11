@@ -11,8 +11,8 @@ export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
   return (
     <div className="space-y-8">
       <header>
-        <p className="mb-2 text-sm font-medium uppercase tracking-wider text-s1">Daily recap · {r.date}</p>
-        <h1 className="max-w-4xl text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">{r.headline}</h1>
+        <p className="eyebrow mb-2">Daily recap · {r.date}</p>
+        <h1 className="max-w-4xl text-3xl font-medium leading-tight tracking-tight sm:text-4xl">{r.headline}</h1>
         <p className="mt-2 text-sm text-muted">
           Generated {fmtDateTime(r.generatedAt)} from live CoinGecko data{live ? "" : " (saved copy)"}. Written automatically from the numbers below.
         </p>
@@ -27,17 +27,17 @@ export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
         <section className="card p-4">
           <p className="mb-2 text-sm text-muted">Share card</p>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={ogUrl} alt={r.headline} width={1200} height={630} className="w-full rounded-lg border border-line" />
+          <img src={ogUrl} alt={r.headline} width={1200} height={630} className="w-full rounded-2xl border border-line" />
           <div className="mt-3 flex flex-wrap gap-2 text-sm">
             <a
               href={`https://x.com/intent/post?text=${encodeURIComponent(tweet)}&url=${encodeURIComponent(pageUrl)}`}
               target="_blank"
               rel="noopener"
-              className="rounded-lg bg-s1 px-3 py-1.5 font-medium text-white hover:brightness-110"
+              className="btn btn-solid"
             >
               Share on X
             </a>
-            <a href={ogUrl} download={`rug-radar-recap-${r.date}.png`} className="rounded-lg border border-line px-3 py-1.5 hover:border-s1">
+            <a href={ogUrl} download={`rug-radar-recap-${r.date}.png`} className="btn">
               Download image
             </a>
           </div>
@@ -57,7 +57,7 @@ export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
       </div>
 
       <section className="card p-5">
-        <h2 className="mb-3 font-semibold">Where that day&rsquo;s tokens launched</h2>
+        <h2 className="mb-3 font-medium">Where that day&rsquo;s tokens launched</h2>
         <div className="flex h-6 w-full overflow-hidden rounded-md">
           {r.dexMix.map((d, i) => (
             <div
@@ -80,10 +80,10 @@ export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
 
       {storedRecaps.length > 0 && (
         <section>
-          <h2 className="mb-2 font-semibold">Past recaps</h2>
+          <h2 className="mb-2 font-medium">Past recaps</h2>
           <div className="flex flex-wrap gap-2 text-sm">
             {storedRecaps.map((x) => (
-              <Link key={x.date} href={`/recap/${x.date}`} className="rounded-lg border border-line px-3 py-1 hover:border-s1">
+              <Link key={x.date} href={`/recap/${x.date}`} className="btn py-1">
                 {x.date}
               </Link>
             ))}
@@ -98,7 +98,7 @@ export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
 function Big({ v, l, tone }: { v: string; l: string; tone?: "good" | "bad" }) {
   return (
     <div className="card p-5">
-      <p className={`text-4xl font-semibold tnum ${tone === "bad" ? "text-bad" : tone === "good" ? "text-good" : ""}`}>{v}</p>
+      <p className={`text-4xl font-medium tnum ${tone === "bad" ? "text-bad" : tone === "good" ? "text-good" : ""}`}>{v}</p>
       <p className="mt-1 text-sm text-muted">{l}</p>
     </div>
   );
@@ -107,7 +107,7 @@ function Big({ v, l, tone }: { v: string; l: string; tone?: "good" | "bad" }) {
 function TokenList({ title, items, empty }: { title: string; items: RecapToken[]; empty?: string }) {
   return (
     <section className="card p-5">
-      <h2 className="mb-3 font-semibold">{title}</h2>
+      <h2 className="mb-3 font-medium">{title}</h2>
       {items.length === 0 ? (
         <p className="text-sm text-muted">{empty ?? "Nothing to show."}</p>
       ) : (

@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { Attribution } from "@/components/Attribution";
 import { PriceChart } from "@/components/charts";
 import { CopyButton } from "@/components/CopyButton";
+import { Arrow } from "@/components/Logo";
 import { SearchBox } from "@/components/SearchBox";
 import { primaryMetrics } from "@/lib/models";
 import { blinkUrl, shareOnXUrl } from "@/lib/blink";
@@ -51,7 +52,7 @@ async function TokenView({ params }: { params: PageProps<"/token/[mint]">["param
     if (res.notFound && (await isWallet(mint))) redirect(`/wallet/${mint}`);
     return (
       <div className="mx-auto max-w-xl space-y-4 py-10 text-center">
-        <h1 className="text-2xl font-semibold">{res.notFound ? "We couldn't find that token" : "Something went wrong"}</h1>
+        <h1 className="text-2xl font-medium">{res.notFound ? "We couldn't find that token" : "Something went wrong"}</h1>
         <p className="text-muted">{res.notFound ? "Make sure it's a Solana token mint or pool address that trades on a DEX." : res.error}</p>
         <SearchBox />
       </div>
@@ -86,10 +87,10 @@ function Report({ r }: { r: TokenReport }) {
           // eslint-disable-next-line @next/next/no-img-element
           <img src={r.image} alt="" className="h-14 w-14 rounded-full border border-line object-cover" />
         ) : (
-          <div className="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-surface text-lg font-semibold">{r.symbol.slice(0, 2)}</div>
+          <div className="flex h-14 w-14 items-center justify-center rounded-full border border-line bg-surface text-lg font-medium">{r.symbol.slice(0, 2)}</div>
         )}
         <div className="min-w-0">
-          <h1 className="truncate text-2xl font-semibold">
+          <h1 className="truncate text-2xl font-medium">
             {r.name} <span className="text-muted">{r.symbol}</span>
           </h1>
           <p className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
@@ -100,9 +101,9 @@ function Report({ r }: { r: TokenReport }) {
           </p>
         </div>
         <div className="ml-auto flex flex-wrap gap-2 text-sm">
-          <a href={shareOnXUrl(pageUrl, r)} target="_blank" rel="noopener" className="rounded-lg border border-line px-3 py-1.5 hover:border-s1">Share on X</a>
-          <a href={blinkUrl(r.mint)} target="_blank" rel="noopener" className="rounded-lg border border-line px-3 py-1.5 hover:border-s1">Open as Blink</a>
-          <a href={`https://www.geckoterminal.com/solana/pools/${r.pool}`} target="_blank" rel="noopener" className="rounded-lg border border-line px-3 py-1.5 hover:border-s1">GeckoTerminal ↗</a>
+          <a href={shareOnXUrl(pageUrl, r)} target="_blank" rel="noopener" className="btn">Share on X</a>
+          <a href={blinkUrl(r.mint)} target="_blank" rel="noopener" className="btn">Open as Blink</a>
+          <a href={`https://www.geckoterminal.com/solana/pools/${r.pool}`} target="_blank" rel="noopener" className="btn">GeckoTerminal <Arrow className="h-3.5 w-3.5" /></a>
         </div>
       </div>
 
@@ -113,7 +114,7 @@ function Report({ r }: { r: TokenReport }) {
           {r.score ? (
             <>
               <div className="mt-2 flex items-end gap-3">
-                <p className={`text-6xl font-semibold tnum ${scoreColor(r.score.value, typical)}`}>{r.score.value}</p>
+                <p className={`text-6xl font-medium tnum ${scoreColor(r.score.value, typical)}`}>{r.score.value}</p>
                 <p className="pb-2 text-muted">/ 100</p>
               </div>
               <p className="mt-2">
@@ -160,11 +161,11 @@ function Report({ r }: { r: TokenReport }) {
 
       <div className="grid gap-4 lg:grid-cols-3">
         <section className="card p-5 lg:col-span-2">
-          <h2 className="text-lg font-semibold">On-chain checks</h2>
+          <h2 className="text-lg font-medium">On-chain checks</h2>
           <p className="mb-4 text-sm text-muted">Read live from Solana and CoinGecko. Shown for context — these are not part of the measured score, because we can&rsquo;t know what they looked like at launch for past tokens.</p>
           <ul className="grid gap-3 sm:grid-cols-2">
             {r.redFlags.map((f) => (
-              <li key={f.id} className="flex gap-3 rounded-xl border border-line p-3">
+              <li key={f.id} className="flex gap-3 rounded-2xl border border-line p-3">
                 <span className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-current text-xs font-bold ${LEVEL[f.level].color}`} aria-label={LEVEL[f.level].label}>
                   {LEVEL[f.level].icon}
                 </span>
@@ -197,15 +198,15 @@ function Report({ r }: { r: TokenReport }) {
         </section>
 
         <section className="card p-5">
-          <h2 className="text-lg font-semibold">Community signal</h2>
+          <h2 className="text-lg font-medium">Community signal</h2>
           <p className="mb-4 text-sm text-muted">Flags are Solana transactions anyone can send from the Blink. Not part of the score.</p>
           <div className="flex gap-3">
-            <div className="flex-1 rounded-xl border border-line p-3 text-center">
-              <p className="text-3xl font-semibold tnum text-bad">{r.flags.rug}</p>
+            <div className="flex-1 rounded-2xl border border-line p-3 text-center">
+              <p className="text-3xl font-medium tnum text-bad">{r.flags.rug}</p>
               <p className="text-sm text-muted">flagged as rug</p>
             </div>
-            <div className="flex-1 rounded-xl border border-line p-3 text-center">
-              <p className="text-3xl font-semibold tnum text-good">{r.flags.vouch}</p>
+            <div className="flex-1 rounded-2xl border border-line p-3 text-center">
+              <p className="text-3xl font-medium tnum text-good">{r.flags.vouch}</p>
               <p className="text-sm text-muted">vouched</p>
             </div>
           </div>
@@ -219,7 +220,7 @@ function Report({ r }: { r: TokenReport }) {
               ))}
             </ul>
           )}
-          <a href={blinkUrl(r.mint)} target="_blank" rel="noopener" className="mt-4 block rounded-xl bg-s1 py-2 text-center font-medium text-white hover:brightness-110">
+          <a href={blinkUrl(r.mint)} target="_blank" rel="noopener" className="btn btn-solid mt-4 w-full py-2.5">
             Flag or vouch with your wallet
           </a>
         </section>

@@ -22,8 +22,8 @@ export default function Methodology() {
   return (
     <article className="mx-auto max-w-3xl space-y-10">
       <header>
-        <p className="mb-2 text-sm font-medium uppercase tracking-wider text-s1">Methodology</p>
-        <h1 className="text-4xl font-semibold tracking-tight">How we measure, and how well it works</h1>
+        <p className="eyebrow mb-2">Methodology</p>
+        <h1 className="text-4xl tracking-tight">How we measure, and how well it works</h1>
         <p className="mt-3 text-lg text-muted">
           Every number on Rug Radar comes from one reproducible pipeline: <code className="text-text">npm run collect</code> then <code className="text-text">npm run evaluate</code>. Nothing is hand-picked. If a result is weak, it is shown as weak.
         </p>
@@ -172,7 +172,7 @@ export default function Methodology() {
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="space-y-4 leading-relaxed">
-      <h2 className="text-2xl font-semibold">{title}</h2>
+      <h2 className="text-2xl tracking-tight">{title}</h2>
       {children}
     </section>
   );

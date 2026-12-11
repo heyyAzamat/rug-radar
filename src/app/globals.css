@@ -1,24 +1,29 @@
 @import "tailwindcss";
 
+/* Monochrome system: black canvas, white rounded blocks, hairline borders.
+   Colour is reserved for data (series + good/bad status). */
 :root {
   color-scheme: dark;
-  --bg: #0f1012;
-  --surface: #191919;
-  --surface-2: #222224;
-  --line: #2c2c2f;
-  --text: #efefef;
-  --muted: #9c9c9c;
-  /* categorical (validated for the dark surface #191919) */
-  --s1: #338ced;
+  --bg: #000000;
+  --surface: #0d0d0d;
+  --surface-2: #161616;
+  --line: #2a2a2a;
+  --text: #f5f5f5;
+  --muted: #9a9a9a;
+  --paper: #ffffff;
+  --ink: #0a0a0a;
+  --radius: 28px;
+  /* categorical (series 1 = white on black) */
+  --s1: #f5f5f5;
   --s2: #e76624;
   --s3: #00a888;
   --s4: #d28e05;
   --s5: #e24d8b;
   /* status */
-  --good: #0aac23;
+  --good: #14b82e;
   --warn: #fbb315;
   --serious: #f18a59;
-  --bad: #dc3c3d;
+  --bad: #ff4d4d;
 }
 
 @theme inline {
@@ -28,25 +33,93 @@
   --color-line: var(--line);
   --color-text: var(--text);
   --color-muted: var(--muted);
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
   --color-good: var(--good);
   --color-warn: var(--warn);
   --color-serious: var(--serious);
   --color-bad: var(--bad);
   --color-s1: var(--s1);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-gsans);
   --font-mono: var(--font-geist-mono);
 }
 
 body {
   background: var(--bg);
   color: var(--text);
-  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  font-family: var(--font-gsans), system-ui, sans-serif;
 }
 
+::selection {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+@layer components {
+/* dark hairline card */
 .card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: var(--radius);
+}
+
+/* white block from the mosaic */
+.paper {
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: var(--radius);
+}
+
+/* "+ Label" eyebrow */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.eyebrow::before {
+  content: "+";
+  font-size: 1.4rem;
+  font-weight: 300;
+  line-height: 1;
+}
+
+/* pill buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  padding: 0.45rem 1rem;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.btn:hover {
+  border-color: var(--text);
+}
+.btn-solid {
+  background: var(--paper);
+  color: var(--ink);
+  border-color: var(--paper);
+  font-weight: 500;
+}
+.btn-solid:hover {
+  background: #dcdcdc;
+  border-color: #dcdcdc;
+}
+
+/* underlined text link with arrow, as in "Discover more ↗" */
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid currentColor;
+}
+
 }
 
 .tnum {
@@ -59,4 +132,19 @@ a {
 
 .recharts-wrapper *:focus {
   outline: none;
+}
+
+@keyframes spin-slow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spin-slow {
+  animation: spin-slow 40s linear infinite;
+  transform-origin: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .spin-slow {
+    animation: none;
+  }
 }
