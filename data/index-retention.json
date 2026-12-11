@@ -1,76 +1,76 @@
 {
-  "measuredAt": "2026-12-10T18:09:39.681Z",
+  "measuredAt": "2026-12-11T04:13:37.383Z",
   "note": "Pools listed by the CoinGecko onchain megafilter per 1-hour launch window, by age of the window.",
   "rows": [
     {
       "ageHours": 24,
-      "pages": 129,
-      "pools": 2569
+      "pages": 94,
+      "pools": 1877
     },
     {
       "ageHours": 48,
-      "pages": 126,
-      "pools": 2516
+      "pages": 97,
+      "pools": 1940
     },
     {
       "ageHours": 72,
-      "pages": 162,
-      "pools": 3240
+      "pages": 89,
+      "pools": 1770
     },
     {
       "ageHours": 96,
-      "pages": 109,
-      "pools": 2170
+      "pages": 97,
+      "pools": 1925
     },
     {
       "ageHours": 120,
-      "pages": 100,
-      "pools": 1993
+      "pages": 89,
+      "pools": 1766
     },
     {
       "ageHours": 144,
-      "pages": 136,
-      "pools": 2713
+      "pages": 85,
+      "pools": 1682
     },
     {
       "ageHours": 168,
-      "pages": 118,
-      "pools": 2347
+      "pages": 51,
+      "pools": 1003
     },
     {
       "ageHours": 192,
-      "pages": 15,
-      "pools": 282
+      "pages": 8,
+      "pools": 146
     },
     {
       "ageHours": 216,
-      "pages": 7,
-      "pools": 135
+      "pages": 5,
+      "pools": 94
     },
     {
       "ageHours": 240,
-      "pages": 5,
-      "pools": 84
+      "pages": 4,
+      "pools": 72
     },
     {
       "ageHours": 288,
       "pages": 3,
-      "pools": 51
+      "pools": 45
     },
     {
       "ageHours": 336,
-      "pages": 3,
-      "pools": 57
+      "pages": 2,
+      "pools": 28
     },
     {
       "ageHours": 408,
-      "pages": 3,
-      "pools": 44
+      "pages": 2,
+      "pools": 27
     },
     {
       "ageHours": 480,
-      "pages": 2,
-      "pools": 40
+      "pages": 1,
+      "pools": 14
     },
     {
       "ageHours": 552,
@@ -79,13 +79,13 @@
     },
     {
       "ageHours": 624,
-      "pages": 2,
-      "pools": 27
+      "pages": 1,
+      "pools": 17
     },
     {
       "ageHours": 720,
       "pages": 2,
-      "pools": 28
+      "pools": 23
     }
   ]
 }
