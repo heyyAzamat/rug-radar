@@ -93,7 +93,8 @@ Data is attributed on every page, chart and share card ("Data provided by CoinGe
 - **On-chain reads** (`src/lib/solana.ts`, JSON-RPC): `getAccountInfo` (jsonParsed) on the mint gives mint authority, freeze authority, supply and decimals. `getTokenLargestAccounts` + `getMultipleAccounts` give the top holders resolved to owners. Accounts owned by the trading pool are excluded, so a bonding curve isn't counted as a whale. `getTokenAccountsByOwner` (Token and Token-2022) powers the wallet scan.
 - **Solana Action / Blink** (`@solana/actions`, spec 2.4): `/actions.json` maps `/token/*` to `/api/actions/token/*`. GET returns the risk card. POST builds a transaction the user signs: a 0-lamport self-transfer that carries a read-only **reference key**, plus an SPL **Memo** `rugradar:v1:<rug|vouch>:<mint>`. Cost is the network fee only. Required CORS, `X-Action-Version` and `X-Blockchain-Ids` headers are set. The transaction was checked with `simulateTransaction` on mainnet.
 - **Community flags read back from the chain:** `getSignaturesForAddress(reference)` returns every flag with its memo, so no database is needed. Flags appear on token pages as a community signal, never inside the measured score.
-- Blink link that works for anyone: `https://dial.to/?action=solana-action:<site>/api/actions/token/<mint>`. For unfurling inside X, the Action must be registered with Dialect (see `docs/DIALECT_REGISTRY.md`).
+- Every token page renders its own Action as a Blink (`#blink`): connect Phantom, Solflare or Backpack and sign the flag memo right there — no third-party Blink client needed. The raw Action link is `solana-action:<site>/api/actions/token/<mint>`.
+- Unfurling inside X needs the Dialect Actions Registry. As of 11 Dec 2026 dial.to and dialect.to return 503 ("deployment paused") and the registry API is unreachable, so registration isn't possible right now; the text is ready in `docs/DIALECT_REGISTRY.md`.
 
 ## Methodology (summary)
 

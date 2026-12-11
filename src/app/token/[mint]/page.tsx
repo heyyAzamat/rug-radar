@@ -7,7 +7,8 @@ import { CopyButton } from "@/components/CopyButton";
 import { Arrow } from "@/components/Logo";
 import { SearchBox } from "@/components/SearchBox";
 import { primaryMetrics } from "@/lib/models";
-import { blinkUrl, shareOnXUrl } from "@/lib/blink";
+import { actionUrl, shareOnXUrl } from "@/lib/blink";
+import { BlinkCard } from "@/components/BlinkCard";
 import { fmtDateTime, fmtInt, fmtPct, fmtUsd, SITE_URL } from "@/lib/site";
 import { getTokenReport, type RedFlag, type TokenReport } from "@/lib/token";
 import { isWallet } from "@/lib/solana";
@@ -102,7 +103,7 @@ function Report({ r }: { r: TokenReport }) {
         </div>
         <div className="ml-auto flex flex-wrap gap-2 text-sm">
           <a href={shareOnXUrl(pageUrl, r)} target="_blank" rel="noopener" className="btn">Share on X</a>
-          <a href={blinkUrl(r.mint)} target="_blank" rel="noopener" className="btn">Open as Blink</a>
+          <a href="#blink" className="btn">Open as Blink</a>
           <a href={`https://www.geckoterminal.com/solana/pools/${r.pool}`} target="_blank" rel="noopener" className="btn">GeckoTerminal <Arrow className="h-3.5 w-3.5" /></a>
         </div>
       </div>
@@ -220,11 +221,15 @@ function Report({ r }: { r: TokenReport }) {
               ))}
             </ul>
           )}
-          <a href={blinkUrl(r.mint)} target="_blank" rel="noopener" className="btn btn-solid mt-4 w-full py-2.5">
+<a href="#blink" className="btn btn-solid mt-4 w-full py-2.5">
             Flag or vouch with your wallet
           </a>
         </section>
       </div>
+
+      <section id="blink" className="card scroll-mt-28 p-5 sm:p-6">
+        <BlinkCard actionUrl={actionUrl(r.mint)} mint={r.mint} />
+      </section>
 
       <div className="flex flex-wrap items-center justify-between gap-2">
         <Attribution inline />
