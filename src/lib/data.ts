@@ -67,8 +67,9 @@ export function at(hours: number, key = "All") {
   return r ? cell(r, key) : undefined;
 }
 
-/** Average launches per hour while the index is complete (age ≤ 7 days). */
+/** Average launches per hour, from hourly counts no older than 5 days when counted (GeckoTerminal starts pruning ~day 7). */
 export function launchesPerHour() {
-  const full = retention.rows.filter((r) => r.ageHours <= 168);
-  return full.length ? full.reduce((s, r) => s + r.pools, 0) / full.length : null;
+  const built = new Date(launches.builtAt).getTime();
+  const fresh = launches.launches.filter((l) => built - new Date(l.hour).getTime() <= 120 * 3600e3);
+  return fresh.length ? fresh.reduce((s, l) => s + l.pools, 0) / fresh.length : null;
 }

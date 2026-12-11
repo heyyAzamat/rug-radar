@@ -70,7 +70,7 @@ await move(560, 260, 1500);
 await sleep(3500);
 await cap("Rug Radar followed a random sample of new launches, hour by hour. Almost all of them stop trading within a day.");
 await sleep(4500);
-await cap("Each block is a measured number: launches per hour, survivors after 3 days, deaths in the first hour.");
+await cap("Each block is a measured number: launches per hour, the longest survivors, deaths in the first hour.");
 await move(700, 470, 900); await sleep(1200);
 await move(980, 470, 900); await sleep(1200);
 await move(1070, 620, 900); await sleep(1500);
