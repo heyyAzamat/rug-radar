@@ -145,3 +145,16 @@ describe("logistic model", () => {
     expect(contributions(m, f)[0].name).toBe(FEATURE_NAMES[0]);
   });
 });
+
+describe("recap token lists", () => {
+  it("keeps one (the first, highest-volume) pool per token", async () => {
+    const { uniqByToken } = await import("../src/lib/recap");
+    const rows = [
+      { mint: "A", pool: "p1", v: 3 },
+      { mint: "B", pool: "p2", v: 2 },
+      { mint: "A", pool: "p3", v: 1 },
+      { mint: null, pool: "p4", v: 0 },
+    ];
+    expect(uniqByToken(rows).map((r) => r.pool)).toEqual(["p1", "p2", "p4"]);
+  });
+});

@@ -55,9 +55,20 @@ async function count(cg: CgClient, q: Record<string, string | number>): Promise<
   return (lo - 1) * 20 + last;
 }
 
-function toTokens(r: PoolList, n = 5): RecapToken[] {
+/** One entry per token: keeps the first (= highest-volume, lists are sorted) pool of each mint. */
+export function uniqByToken<T extends { mint: string | null; pool: string }>(items: T[]): T[] {
+  const seen = new Set<string>();
+  return items.filter((t) => {
+    const k = t.mint ?? t.pool;
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+}
+
+export function toTokens(r: PoolList, n = 5): RecapToken[] {
   const inc = includedMap(r.included);
-  return r.data.slice(0, n).map((p) => {
+  return uniqByToken(r.data.map((p) => {
     const base = inc.get(relId(p.relationships?.base_token) ?? "") as TokenResource | undefined;
     return {
       symbol: base?.attributes.symbol ?? p.attributes.name.split(" / ")[0],
@@ -70,7 +81,7 @@ function toTokens(r: PoolList, n = 5): RecapToken[] {
       fdvUsd: num(p.attributes.fdv_usd),
       createdAt: p.attributes.pool_created_at,
     };
-  });
+  })).slice(0, n);
 }
 
 const usd = (v: number) => (v >= 1e6 ? `$${(v / 1e6).toFixed(1)}M` : v >= 1e3 ? `$${(v / 1e3).toFixed(0)}k` : `$${v.toFixed(0)}`);

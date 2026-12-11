@@ -54,7 +54,7 @@ export default function Home() {
             We followed <span className="text-text tnum">{fmtInt(c.pools)}</span> randomly sampled tokens from launch.
             {hour?.share != null && <> Only {fmtPct(hour.share, 1)} were still trading after one hour.</>} Paste any token to see its odds.
           </p>
-          <div>
+          <div id="check" className="scroll-mt-28">
             <SearchBox />
             {examples.length > 0 && (
               <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted">

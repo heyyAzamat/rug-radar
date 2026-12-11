@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import { Geist_Mono, Google_Sans } from "next/font/google";
 import Link from "next/link";
+import { Suspense } from "react";
 import { Attribution } from "@/components/Attribution";
 import { Logo } from "@/components/Logo";
-import { SearchBox } from "@/components/SearchBox";
+import { HeaderSearch } from "@/components/HeaderSearch";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -34,9 +35,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
               <Link href="/recap" className="hover:text-text">Daily recap</Link>
               <Link href="/methodology" className="hover:text-text">Methodology</Link>
             </nav>
-            <div className="w-full md:w-72">
-              <SearchBox compact />
-            </div>
+            <Suspense fallback={null}>
+              <HeaderSearch />
+            </Suspense>
           </div>
         </header>
         <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-10">{children}</main>

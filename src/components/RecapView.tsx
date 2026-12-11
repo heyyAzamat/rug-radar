@@ -1,8 +1,10 @@
 import Link from "next/link";
 import { Attribution } from "./Attribution";
+import { DotSphere } from "./DotSphere";
+import { CountUp, LiveBadge, LiveLaunches, SinceOpened } from "./Live";
 import { fmtChange, type Recap, type RecapToken } from "@/lib/recap";
 import { storedRecaps } from "@/lib/recaps";
-import { fmtDateTime, fmtInt, fmtPct, fmtUsd, SITE_URL } from "@/lib/site";
+import { fmtDateTime, fmtPct, fmtUsd, SITE_URL } from "@/lib/site";
 
 export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
   const ogUrl = live ? `${SITE_URL}/api/og/recap` : `${SITE_URL}/api/og/recap?date=${r.date}`;
@@ -11,12 +13,32 @@ export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
   return (
     <div className="space-y-8">
       <header>
-        <p className="eyebrow mb-2">Daily recap · {r.date}</p>
+        <div className="mb-3 flex flex-wrap items-center gap-3">
+          <p className="eyebrow">Daily recap · {r.date}</p>
+          {live && <LiveBadge since={r.generatedAt} />}
+        </div>
         <h1 className="max-w-4xl text-3xl font-medium leading-tight tracking-tight sm:text-4xl">{r.headline}</h1>
         <p className="mt-2 text-sm text-muted">
           Generated {fmtDateTime(r.generatedAt)} from live CoinGecko data{live ? "" : " (saved copy)"}. Written automatically from the numbers below.
         </p>
       </header>
+
+      {live && (
+        <div className="grid gap-4 lg:grid-cols-3">
+          <section className="paper flex flex-col justify-between gap-6 p-6">
+            <div className="flex items-start justify-between">
+              <p className="text-sm text-black/55">Right now</p>
+              <div className="flex aspect-square w-32 items-center justify-center rounded-[22px] bg-ink text-white">
+                <DotSphere className="h-[82%] w-[82%]" />
+              </div>
+            </div>
+            <SinceOpened perHour={r.launches / 24} />
+          </section>
+          <section className="card p-6 lg:col-span-2">
+            <LiveLaunches />
+          </section>
+        </div>
+      )}
 
       <div className="grid gap-6 lg:grid-cols-[1.3fr_1fr]">
         <section className="card space-y-3 p-6 leading-relaxed">
@@ -45,9 +67,9 @@ export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
       </div>
 
       <div className="grid gap-4 sm:grid-cols-3">
-        <Big v={fmtInt(r.launches)} l={`tokens launched ${fmtDateTime(r.window.from)} – ${fmtDateTime(r.window.to)}`} />
-        <Big v={fmtPct(1 - r.stillTradingShare, 1)} l="stopped trading two days later" tone="bad" />
-        <Big v={fmtInt(r.stillTrading)} l={`still trading ≥ ${fmtUsd(100)} a day`} tone="good" />
+        <Big v={<CountUp value={r.launches} />} l={`tokens launched ${fmtDateTime(r.window.from)} – ${fmtDateTime(r.window.to)}`} />
+        <Big v={<CountUp value={1 - r.stillTradingShare} format="pct" />} l="stopped trading two days later" tone="bad" />
+        <Big v={<CountUp value={r.stillTrading} />} l={`still trading ≥ ${fmtUsd(100)} a day`} tone="good" />
       </div>
 
       <div className="grid gap-6 lg:grid-cols-3">
@@ -95,7 +117,7 @@ export function RecapView({ recap: r, live }: { recap: Recap; live: boolean }) {
   );
 }
 
-function Big({ v, l, tone }: { v: string; l: string; tone?: "good" | "bad" }) {
+function Big({ v, l, tone }: { v: React.ReactNode; l: string; tone?: "good" | "bad" }) {
   return (
     <div className="card p-5">
       <p className={`text-4xl font-medium tnum ${tone === "bad" ? "text-bad" : tone === "good" ? "text-good" : ""}`}>{v}</p>

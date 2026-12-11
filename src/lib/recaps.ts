@@ -1,9 +1,15 @@
 import "server-only";
 import { cacheLife } from "next/cache";
 import stored from "../../data/recaps.json";
-import { buildRecap, type Recap } from "./recap";
+import { buildRecap, uniqByToken, type Recap } from "./recap";
 
-export const storedRecaps = (stored as { recaps: Recap[] }).recaps;
+export const storedRecaps = (stored as { recaps: Recap[] }).recaps.map((r) => ({
+  ...r,
+  breakouts: uniqByToken(r.breakouts),
+  rugs: uniqByToken(r.rugs ?? []),
+  freshest: uniqByToken(r.freshest ?? []),
+  trending: uniqByToken(r.trending),
+}));
 
 /** Live recap (cached for hours) when an API key is configured; otherwise the latest stored one. */
 export async function latestRecap(): Promise<{ recap: Recap | null; live: boolean }> {
