@@ -175,10 +175,10 @@ export function LiveLaunches() {
               <span className="flex min-w-0 items-center gap-2">
                 {p.mint ? (
                   <Link href={`/token/${p.mint}`} className="truncate font-medium hover:underline">
-                    ${p.symbol}
+                    ${p.symbol.replace(/^\$+/, "")}
                   </Link>
                 ) : (
-                  <span className="truncate font-medium">${p.symbol}</span>
+                  <span className="truncate font-medium">${p.symbol.replace(/^\$+/, "")}</span>
                 )}
                 {isNew && <span className="rounded-full bg-paper px-1.5 text-[10px] font-medium text-ink">NEW</span>}
               </span>

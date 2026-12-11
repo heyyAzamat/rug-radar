@@ -137,9 +137,9 @@ function TokenList({ title, items, empty }: { title: string; items: RecapToken[]
           {items.map((t) => (
             <li key={t.pool} className="flex items-center gap-2">
               {t.mint ? (
-                <Link href={`/token/${t.mint}`} className="truncate font-medium hover:underline">${t.symbol}</Link>
+                <Link href={`/token/${t.mint}`} className="truncate font-medium hover:underline">${t.symbol.replace(/^\$+/, "")}</Link>
               ) : (
-                <span className="truncate font-medium">${t.symbol}</span>
+                <span className="truncate font-medium">${t.symbol.replace(/^\$+/, "")}</span>
               )}
               <span className="ml-auto tnum text-muted">{fmtUsd(t.volume24hUsd)}</span>
               {t.priceChange24hPct !== null && (

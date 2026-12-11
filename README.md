@@ -27,7 +27,11 @@ Risk model, time-split test on later launches (first-hour features only):
 
 ## Screenshots
 
-_<add 2–4 screenshots in docs/screenshots/>_
+| Survival study | Live daily recap |
+|---|---|
+| ![Survival study: headline numbers as a mosaic of blocks](docs/screenshots/home.png) | ![Daily recap with the live feed of new Solana launches](docs/screenshots/recap.png) |
+| **Token check** | **Methodology** |
+| ![Token check: risk score, price, on-chain checks, community flags](docs/screenshots/token.png) | ![Methodology: sample, definitions, survival table](docs/screenshots/methodology.png) |
 
 ## What's in it
 
